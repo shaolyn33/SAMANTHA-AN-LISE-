@@ -1,0 +1,6 @@
+{
+  "name": "SAMANTHA GRADUATION",
+  "description": "Identifique cartas colecionáveis e estime a qualidade visual com critérios inspirados em PSA, BGS e TAG.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
